@@ -14,7 +14,7 @@
       'La primera vez, si macOS dice que no puede verificarla: <b>Ajustes del Sistema → Privacidad y seguridad → «Abrir igualmente»</b>.',
       'La primera apertura puede tardar uno o dos minutos. Luego abre tu <b>.top</b> con <b>Archivo → Abrir</b>.'] },
     win: { t: 'Windows 10/11', p: [
-      'Ejecuta el instalador <b>TopoVia-0.88.0-Windows-x64-Setup.exe</b>.',
+      'Ejecuta el instalador <b>TopoVia-0.89.0-Windows-x64-Setup.exe</b>.',
       'Si aparece «Windows protegió su PC»: <b>Más información → Ejecutar de todas formas</b>.',
       'Sigue el instalador. TopoVía queda en el menú <b>Inicio</b> y en el escritorio.',
       'Abre tu proyecto con <b>Archivo → Abrir</b> y elige el <b>.top</b>.'] }

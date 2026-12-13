@@ -9,48 +9,48 @@
       {
         "platform": "macos",
         "arch": "arm64",
-        "version": "0.88.0",
+        "version": "0.89.0",
         "minimumOS": "15.0",
-        "url": "https://github.com/JuniorFerdev/topovia-web/releases/download/v0.88.0/TopoVia-0.88.0-macOS-arm64.dmg",
-        "size": 288163194,
-        "sha256": "efbc12060342f97009dbb3c6e46587d17d170a2e4b6f67ad58cd3d9c25a01fab",
+        "url": "https://github.com/JuniorFerdev/topovia-web/releases/download/v0.89.0/TopoVia-0.89.0-macOS-arm64.dmg",
+        "size": 285587776,
+        "sha256": "06bdc1c2257675297750457bb80911c04d7891b01e51379ccf7dadb2fc506a35",
         "notes": [
-          "Versi\u00f3n mejorada: TopoV\u00eda abre los .top de TOPO3 con los mismos resultados.",
-          "Nuevas ventanas como TOPO3: C\u00e1lculo de secciones, Dise\u00f1o curvas verticales, revisi\u00f3n 80, Tipos de materiales y Estructura.",
-          "Vol\u00famenes por el m\u00e9todo Lineal de TOPO3 y actualizaci\u00f3n autom\u00e1tica."
+          "Tema oscuro tipo AutoCAD, con opci\u00f3n de tema claro",
+          "Ventana de inicio con logo, versi\u00f3n, aviso de actualizaci\u00f3n y elecci\u00f3n de tema",
+          "Revisi\u00f3n normativa INV\u00cdAS con informe PDF"
         ]
       },
       {
         "platform": "macos",
         "arch": "x86_64",
-        "version": "0.88.0",
+        "version": "0.89.0",
         "minimumOS": "12.0",
-        "url": "https://github.com/JuniorFerdev/topovia-web/releases/download/v0.88.0/TopoVia-0.88.0-macOS-x86_64.dmg",
-        "size": 327119135,
-        "sha256": "970f739540bc1806845ee9f3cf659c5880efae4209804d681a03d4d79ea24cb0",
+        "url": "https://github.com/JuniorFerdev/topovia-web/releases/download/v0.89.0/TopoVia-0.89.0-macOS-x86_64.dmg",
+        "size": 325693180,
+        "sha256": "935d564693265ce28f5e3aa11829f1aee0c5344814ae4afd9ac6c2c4d6fcf5b3",
         "notes": [
-          "Versi\u00f3n mejorada: TopoV\u00eda abre los .top de TOPO3 con los mismos resultados.",
-          "Nuevas ventanas como TOPO3: C\u00e1lculo de secciones, Dise\u00f1o curvas verticales, revisi\u00f3n 80, Tipos de materiales y Estructura.",
-          "Vol\u00famenes por el m\u00e9todo Lineal de TOPO3 y actualizaci\u00f3n autom\u00e1tica."
+          "Tema oscuro tipo AutoCAD, con opci\u00f3n de tema claro",
+          "Ventana de inicio con logo, versi\u00f3n, aviso de actualizaci\u00f3n y elecci\u00f3n de tema",
+          "Revisi\u00f3n normativa INV\u00cdAS con informe PDF"
         ]
       },
       {
         "platform": "windows",
         "arch": "x86_64",
-        "version": "0.88.0",
+        "version": "0.89.0",
         "minimumOS": "10.0",
-        "url": "https://github.com/JuniorFerdev/topovia-web/releases/download/v0.88.0/TopoVia-0.88.0-Windows-x64-Setup.exe",
-        "size": 180085247,
-        "sha256": "1307e0344a0940b545ab058ac622e7d27b14f833cbd5daefd121ae175df25d0b",
+        "url": "https://github.com/JuniorFerdev/topovia-web/releases/download/v0.89.0/TopoVia-0.89.0-Windows-x64-Setup.exe",
+        "size": 180110343,
+        "sha256": "5b5a15130da48202d8dd8e9e62524a41a3890cf1fdd43ccc2e3c8da1dcc0cc5b",
         "notes": [
-          "Versi\u00f3n mejorada: TopoV\u00eda abre los .top de TOPO3 con los mismos resultados.",
-          "Nuevas ventanas como TOPO3: C\u00e1lculo de secciones, Dise\u00f1o curvas verticales, revisi\u00f3n 80, Tipos de materiales y Estructura.",
-          "Vol\u00famenes por el m\u00e9todo Lineal de TOPO3 y actualizaci\u00f3n autom\u00e1tica."
+          "Tema oscuro tipo AutoCAD, con opci\u00f3n de tema claro",
+          "Ventana de inicio con logo, versi\u00f3n, aviso de actualizaci\u00f3n y elecci\u00f3n de tema",
+          "Revisi\u00f3n normativa INV\u00cdAS con informe PDF"
         ]
       }
     ],
-    "issuedAt": "2026-12-13T02:15:47.861275+00:00",
-    "expiresAt": "2027-02-11T02:15:47.861275+00:00"
+    "issuedAt": "2026-12-13T16:19:57.378142+00:00",
+    "expiresAt": "2027-02-11T16:19:57.378142+00:00"
   },
-  "signature": "d8mvurY5vYaG5ivG3be7WE2pDYneMJkTbCHR/lfYPgsIc7/Zn8FtzoItx3wVW+NJkusLy5DvtFfBTqhaEcrcAw=="
+  "signature": "Hf5c0RkqXIy8EhJZ7MYSX1RQBlg7MUhmlbmiUWwlSuKrCH5cs2/iSMN6xPfHo8n6leuYCbRPwQS7RPvXo8q8AQ=="
 }
