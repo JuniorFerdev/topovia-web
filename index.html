@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Página de presentación de TopoVía, programa de diseño geométrico de vías compatible con los proyectos de TOPO3. Fondo oscuro con curvas de nivel, portada con planta, perfil y vista 3D de un diseño vial con flechas de corte, relleno, berma y cuneta, e íconos animados al hacer scroll. Es una landing de descarga de software tipo sitio de producto.">
 <meta name="description" content="TopoVía abre proyectos de TOPO3 y obtiene los mismos resultados: terreno, planta, perfil, peraltado, secciones, volúmenes y costos.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%278%27 fill=%27%230a0e13%27/%3E%3Cpath d=%27M4 30c8-10 14 6 24-8%27 fill=%27none%27 stroke=%27%23cf9f6c%27 stroke-width=%273%27/%3E%3Cpath d=%27M3 36C14 34 18 14 37 10%27 fill=%27none%27 stroke=%27%23e04535%27 stroke-width=%275%27 stroke-linecap=%27round%27/%3E%3C/svg%3E"><meta property="og:title" content="TopoVía"><meta property="og:description" content="Abre tus proyectos de TOPO3 en el Mac y obtén los mismos resultados."><link rel="stylesheet" href="assets/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%278%27 fill=%27%230a0e13%27/%3E%3Cpath d=%27M4 30c8-10 14 6 24-8%27 fill=%27none%27 stroke=%27%23cf9f6c%27 stroke-width=%273%27/%3E%3Cpath d=%27M3 36C14 34 18 14 37 10%27 fill=%27none%27 stroke=%27%23e04535%27 stroke-width=%275%27 stroke-linecap=%27round%27/%3E%3C/svg%3E"><meta property="og:title" content="TopoVía"><meta property="og:description" content="Abre tus proyectos de TOPO3 en el Mac y obtén los mismos resultados."><link rel="stylesheet" href="assets/app.css?v=20261212b">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="ic-win" viewBox="0 0 160 110">
@@ -177,13 +177,19 @@
  <div class="dscr"><div class="panel"><h3>TopoVía</h3><p class="ver">Arrastra la app a Aplicaciones y abre tu primer .top.</p>
   <div class="plat"><a href="https://github.com/JuniorFerdev/topovia-web/releases/download/v0.88.0/TopoVia-0.88.0-macOS-arm64.dmg"><svg viewBox="0 0 160 110" aria-hidden="true"><use href="#ic-m"/></svg><span class="t">macOS · Apple Silicon (M1 o posterior)<small>Versión 0.88.0 · DMG 275 MB · macOS 15+</small></span><span class="go">Descargar</span></a><a href="https://github.com/JuniorFerdev/topovia-web/releases/download/v0.88.0/TopoVia-0.88.0-macOS-x86_64.dmg"><svg viewBox="0 0 160 110" aria-hidden="true"><use href="#ic-intel"/></svg><span class="t">macOS · Intel<small>Versión 0.88.0 · macOS 12+</small></span><span class="go">Descargar</span></a><a href="https://github.com/JuniorFerdev/topovia-web/releases/download/v0.88.0/TopoVia-0.88.0-Windows-x64-Setup.exe"><svg viewBox="0 0 160 110" aria-hidden="true"><use href="#ic-win"/></svg><span class="t">Windows 10/11 (x64)<small>Versión 0.88.0 · instalador 172 MB</small></span><span class="go">Descargar</span></a></div>
   <p class="aviso" id="descarga-pendiente" role="status">Versión de pruebas sin firma de Apple ni de Microsoft: la primera vez, en Mac ábrela desde Ajustes del Sistema → Privacidad y seguridad → «Abrir igualmente»; en Windows, en el aviso de SmartScreen, «Más información» → «Ejecutar de todas formas». Después se actualiza sola.</p>
-  <p class="act-nota">Actualizaciones: en preparación. La app avisará cuando haya una versión nueva y se actualizará sola, sin reinstalar.</p></div>
- <div class="panel"><h3>Novedades</h3><p class="ver">0.88.0 · 12 de diciembre de 2026 · versión de pruebas</p>
-  <ul style="padding-left:20px;color:#bdc6ce;font-size:16px;display:grid;gap:6px">
-   <li>Lectura del .top de TOPO3 con su diseño completo: terreno, planta, perfil y peraltado.</li>
-   <li>Secciones transversales por lados con terrazas, cunetas y capas de pavimento.</li>
-   <li>Volúmenes de corte y lleno por los métodos Lineal y Área promedio, con materiales y costos.</li>
-   <li>Verificación con un proyecto real: peraltes iguales en todas las abscisas.</li></ul></div></div>
+  <p class="act-nota">Actualizaciones automáticas activas: al abrirse, la app avisa si hay una versión nueva y se actualiza sola, sin reinstalar.</p></div>
+ <div class="panel nov"><h3>Novedades</h3>
+  <p class="nov-v">0.88.0 · 12 de diciembre de 2026</p>
+  <ul class="nov-l">
+   <li><b>Ya disponible para Mac con procesador Intel</b> (macOS 12 o posterior). Ahora hay descarga para los tres sistemas.</li>
+   <li><b>Se actualiza sola:</b> al abrirla, TopoVía avisa si hay una versión nueva y la instala con un clic (Mac y Windows).</li>
+   <li><b>Instalador para Windows 10/11.</b></li>
+   <li><b>Ventanas iguales a TOPO3:</b> Cálculo de secciones, Diseño de curvas verticales con su ventana «80», Materiales y Estructura del pavimento.</li>
+   <li><b>Volúmenes por el método Lineal</b>, el mismo de TOPO3, como opción por defecto.</li></ul>
+  <p class="nov-v">En camino · próxima versión</p>
+  <ul class="nov-l prox">
+   <li><b>Revisión normativa INVÍAS:</b> revisa planta, perfil y sección contra el Manual de Diseño Geométrico 2008, dice qué no cumple y cómo corregirlo, con informe PDF.</li>
+   <li><b>Tema oscuro</b> al estilo de AutoCAD en toda la aplicación.</li></ul></div></div>
  <p class="marcas">Windows es marca de Microsoft; Mac y macOS son marcas de Apple.</p></div>
 </section>
 
