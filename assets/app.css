@@ -333,12 +333,12 @@ footer a{color:var(--texto)}
 .fin-pie p+p{margin-top:2px}
 
 /* ajustes 12-12-2026: novedades más a la derecha y letra pequeña más grande */
-.dscr{grid-template-columns:1.35fr 1fr;gap:7vw}
+.dscr{grid-template-columns:1fr 1.2fr;gap:3vw}
 .nov-v{color:var(--amar);font-size:16px;letter-spacing:.02em;margin:18px 0 10px}
 .nov h3+.nov-v{margin-top:4px}
 .nov-l{padding-left:20px;color:#c9d1d8;font-size:16.5px;display:grid;gap:8px;line-height:1.45}
 .nov-l b{color:#eef2f5;font-weight:600}
-.nov-l.prox{color:#a9b4bd}
+.nov-l.nov-prox{color:#a9b4bd}
 .credito{font-size:15.5px}.credito span{font-size:14.5px}
 .rot{font-size:12.5px}.rot small{font-size:13.5px}.rot b{font-size:15px}
 .win .tit{font-size:13.5px}
