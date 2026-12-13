@@ -21,6 +21,20 @@
         ]
       },
       {
+        "platform": "macos",
+        "arch": "x86_64",
+        "version": "0.88.0",
+        "minimumOS": "12.0",
+        "url": "https://github.com/JuniorFerdev/topovia-web/releases/download/v0.88.0/TopoVia-0.88.0-macOS-x86_64.dmg",
+        "size": 327119135,
+        "sha256": "970f739540bc1806845ee9f3cf659c5880efae4209804d681a03d4d79ea24cb0",
+        "notes": [
+          "Versi\u00f3n mejorada: TopoV\u00eda abre los .top de TOPO3 con los mismos resultados.",
+          "Nuevas ventanas como TOPO3: C\u00e1lculo de secciones, Dise\u00f1o curvas verticales, revisi\u00f3n 80, Tipos de materiales y Estructura.",
+          "Vol\u00famenes por el m\u00e9todo Lineal de TOPO3 y actualizaci\u00f3n autom\u00e1tica."
+        ]
+      },
+      {
         "platform": "windows",
         "arch": "x86_64",
         "version": "0.88.0",
@@ -35,8 +49,8 @@
         ]
       }
     ],
-    "issuedAt": "2026-12-13T01:50:14.991775+00:00",
-    "expiresAt": "2027-02-11T01:50:14.991775+00:00"
+    "issuedAt": "2026-12-13T02:15:47.861275+00:00",
+    "expiresAt": "2027-02-11T02:15:47.861275+00:00"
   },
-  "signature": "2b8PjM4clq8Ih0daHDmLAtwfO+VBjye6z3/ynAPRbh8RLB6aZD5klLvf9ppTWO89c8g/mzismjYOssCjlwzhBA=="
+  "signature": "d8mvurY5vYaG5ivG3be7WE2pDYneMJkTbCHR/lfYPgsIc7/Zn8FtzoItx3wVW+NJkusLy5DvtFfBTqhaEcrcAw=="
 }
