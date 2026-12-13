@@ -347,3 +347,20 @@ footer a{color:var(--texto)}
 .act-nota,.odo,.dev-c,.marcheta{font-size:16px}
 footer{font-size:15.5px}
 @media(max-width:1100px){.dscr{gap:28px}}
+
+/* descarga más abierta y legible (12-12-2026) */
+#descarga .in{max-width:1680px}
+.dscr{grid-template-columns:minmax(440px,1fr) 1.45fr;gap:44px;align-items:start}
+.dscr .panel{padding:34px 38px}
+.plat{gap:14px}
+.plat a{padding:18px 22px;gap:16px}
+.plat a .t{line-height:1.2}
+.plat a .t small{margin-top:5px;line-height:1.4}
+.nov h3{margin-bottom:8px}
+.nov-cols{display:grid;gap:8px}
+.nov-v{font-size:16.5px;margin:22px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--linea)}
+.nov-l{font-size:17px;line-height:1.6;gap:14px;padding-left:22px}
+.nov-sig{background:rgba(242,194,48,.04);border-left:3px solid rgba(242,194,48,.5);padding:2px 22px 18px;border-radius:2px}
+.nov{container-type:inline-size}
+@container (min-width:860px){.nov-cols{grid-template-columns:1.25fr 1fr;gap:40px}.nov-sig{margin-top:22px}.nov-sig .nov-v{margin-top:18px}}
+@media(max-width:1100px){.dscr{grid-template-columns:1fr}.dscr .panel{padding:24px}}
