@@ -20,12 +20,15 @@
       'Abre tu proyecto con <b>Archivo → Abrir</b> y elige el <b>.top</b>.'] }
   };
   var tit = dlg.querySelector('#dl-tit'), ol = dlg.querySelector('.dl-pasos'), btn = dlg.querySelector('.dl-btn');
-  var movil = matchMedia('(hover: none) and (pointer: coarse)').matches;
-  dlg.classList.toggle('es-movil', movil);
+  function esMovil() {
+    return /Android|iPhone|iPod|Mobile/i.test(navigator.userAgent) ||
+      (matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches && innerWidth < 900);
+  }
   document.querySelectorAll('.plat a[data-so]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       var d = P[a.dataset.so]; if (!d) return;
       e.preventDefault();
+      var movil = esMovil(); dlg.classList.toggle('es-movil', movil);
       tit.textContent = d.t;
       ol.innerHTML = d.p.map(function (x) { return '<li>' + x + '</li>'; }).join('');
       btn.href = a.href;
